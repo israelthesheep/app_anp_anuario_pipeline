@@ -3,6 +3,19 @@
 
 Pipeline público desenvolvido no ecossistema **Israel The Sheep** para inventário, obtenção, diagnóstico, tratamento, validação, materialização e preparação de dados do **Anuário Estatístico Brasileiro do Petróleo, Gás Natural e Biocombustíveis**, publicado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis — ANP.
 
+## Ecossistema público do projeto
+
+Este trabalho integra diferentes plataformas públicas, cada uma com uma função específica no processo de publicação, documentação e análise dos dados.
+
+* **Dashboard no Tableau Public:** [Acessar visualização](https://public.tableau.com/app/profile/israel.sheep/viz/ANP-leodieselv1_0/Principal?publish=yes)
+* **Dataset no Kaggle:** [Acessar conjunto de dados](https://www.kaggle.com/datasets/israelthesheep/brazil-diesel-distributor-shares-20182025/data)
+* **Notebook no Kaggle:** [Acessar análise reproduzível](https://www.kaggle.com/code/israelthesheep/brazilian-diesel-distributor-shares)
+* **Repositório no GitHub:** [Acessar código-fonte](https://github.com/israelthesheep/app_anp_anuario_pipeline)
+* **Artigo no Medium:** [Acessar artigo](https://github.com/israelthesheep/app_anp_anuario_pipeline)
+
+O pipeline publicado neste repositório é responsável pelo inventário, tratamento, validação, materialização e preparação dos dados utilizados nas demais plataformas.
+
+
 ## Identidade do projeto
 
 - **Organização responsável:** Israel The Sheep

@@ -1,0 +1,2 @@
+# Dependência externa utilizada pelo pipeline
+psycopg[binary]>=3,<4

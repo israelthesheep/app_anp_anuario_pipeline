@@ -1,0 +1,48 @@
+# Ambientes locais
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Configurações sensíveis
+.env
+.env.*
+!.env.example
+
+# Logs e temporários
+logs/*
+!logs/.gitkeep
+tmp_local/*
+!tmp_local/.gitkeep
+
+# Arquivos locais de execução
+*.log
+*.tmp
+
+# Dados baixados ou gerados
+data/
+downloads/
+exports/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Regras reforçadas para publicação pública
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials/
+secrets/
+*password*.txt
+*.bak
+*.bak_*
+outputs/
+.idea/
+.vscode/

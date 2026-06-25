@@ -1,4 +1,5 @@
 # ANP Anuário Estatístico — Pipeline de Dados
+<img width="1774" height="405" alt="ChatGPT Image 20 de jun  de 2026, 16_19_35 - Copia" src="https://github.com/user-attachments/assets/5552d2b2-1aea-454b-8006-290b9f1ae6e3" />
 
 Pipeline público desenvolvido no ecossistema **Israel The Sheep** para inventário, obtenção, diagnóstico, tratamento, validação, materialização e preparação de dados do **Anuário Estatístico Brasileiro do Petróleo, Gás Natural e Biocombustíveis**, publicado pela Agência Nacional do Petróleo, Gás Natural e Biocombustíveis — ANP.
 
